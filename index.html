@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>NutriCalc — Calculadora Nutricional Profissional | Tabela ANVISA em Segundos</title>
+  <meta name="description" content="NutriCalc é o software desktop gratuito para nutricionistas e profissionais de alimentos. Gere tabelas ANVISA, analise conservantes e calcule macros offline."/>
+  <meta name="keywords" content="calculadora nutricional, tabela nutricional, ANVISA, nutricionista, macros, calorias, software nutricional, NutriCalc"/>
+  <meta property="og:title" content="NutriCalc — Tabela Nutricional em Segundos"/>
+  <meta property="og:description" content="Software desktop para gerar tabelas ANVISA, calcular macros e analisar conservantes. 100% offline, sem mensalidade."/>
+  <meta property="og:image" content="screen1.png"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<canvas id="particles-canvas"></canvas>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <div class="container nav-inner">
+    <a href="#hero" class="nav-logo"><span class="logo-verde">Nutri</span><span class="logo-branco">Calc</span></a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#problem">Problema</a></li>
+      <li><a href="#features">Funcionalidades</a></li>
+      <li><a href="#demo">Demo</a></li>
+      <li><a href="#audience">Para quem</a></li>
+      <li><a href="#calculator">Calculadora</a></li>
+      <li><a href="#contact" class="btn btn-primary nav-cta">Adquirir</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg-gradient"></div>
+  <div class="container hero-grid">
+    <div class="hero-text" data-aos="fade-right">
+      <div class="hero-pills">
+        <span class="pill green">✦ Grátis</span>
+        <span class="pill blue">⚡ Offline</span>
+        <span class="pill orange">🚀 Rápido</span>
+      </div>
+      <h1 class="hero-title">Tabela nutricional<br/><span class="grad">pronta em segundos</span></h1>
+      <p class="hero-sub">Pare de calcular manualmente. O <strong>NutriCalc</strong> gera tabelas no padrão <strong>ANVISA</strong>, analisa conservantes, calcula macros e exibe o perfil nutricional — sem internet, sem mensalidade.</p>
+      <div class="hero-actions">
+        <a href="#contact" class="btn btn-primary btn-lg pulse-btn">⬇ Baixar versão teste</a>
+        <a href="#demo" class="btn btn-glass btn-lg">▶ Ver demo</a>
+      </div>
+      <div class="hero-trust">
+        <span>🏆 Padrão ANVISA</span><span class="tdiv"></span>
+        <span>🔒 Dados locais</span><span class="tdiv"></span>
+        <span>💻 Windows</span>
+      </div>
+    </div>
+    <div class="hero-mockup" data-aos="fade-left">
+      <div class="mockup-3d">
+        <div class="mockup-glow"></div>
+        <div class="mockup-frame">
+          <div class="mockup-bar">
+            <span class="dot rd"></span><span class="dot yl"></span><span class="dot gn"></span>
+            <span class="mbar-title">NutriCalc v1.0</span>
+          </div>
+          <img src="screen1.png" alt="Interface NutriCalc"/>
+        </div>
+       
+</section>
+
+<!-- STATS -->
+<div id="stats">
+  <div class="container stats-bar">
+    <div class="stat-item" data-aos="fade-up">
+      <span class="stat-num" data-target="40">0</span><span class="stat-suf">+</span>
+      <div class="stat-lbl">Alimentos cadastrados</div>
+    </div>
+    <div class="stat-div"></div>
+    <div class="stat-item" data-aos="fade-up" data-aos-delay="80">
+      <span class="stat-num" data-target="35">0</span><span class="stat-suf">+</span>
+      <div class="stat-lbl">Conservantes & aditivos</div>
+    </div>
+    <div class="stat-div"></div>
+    <div class="stat-item" data-aos="fade-up" data-aos-delay="160">
+      <span class="stat-num" data-target="100">0</span><span class="stat-suf">%</span>
+      <div class="stat-lbl">Offline, sem internet</div>
+    </div>
+    <div class="stat-div"></div>
+    <div class="stat-item" data-aos="fade-up" data-aos-delay="240">
+      <span class="stat-num" data-target="3">0</span><span class="stat-suf">s</span>
+      <div class="stat-lbl">Para gerar a tabela</div>
+    </div>
+  </div>
+</div>
+
+<!-- PROBLEMA → SOLUÇÃO -->
+<section id="problem">
+  <div class="container">
+    <div class="prob-grid">
+      <div class="prob-side" data-aos="fade-right">
+        <span class="tag red-tag">O problema</span>
+        <h2>Calcular nutrição manualmente é lento e cheio de erros</h2>
+        <div class="pain-list">
+          <div class="pain-item"><span class="px">✗</span><p>Planilhas que levam horas para montar</p></div>
+          <div class="pain-item"><span class="px">✗</span><p>Fórmulas erradas que invalidam toda a tabela</p></div>
+          <div class="pain-item"><span class="px">✗</span><p>Nenhum controle sobre conservantes legais</p></div>
+          <div class="pain-item"><span class="px">✗</span><p>Sites lentos que precisam de internet</p></div>
+        </div>
+      </div>
+      <div class="prob-arrow" data-aos="zoom-in"><div class="arrow-circle">→</div></div>
+      <div class="sol-side" data-aos="fade-left">
+        <span class="tag">A solução</span>
+        <h2>NutriCalc resolve em <span class="grad">segundos</span></h2>
+        <div class="sol-list">
+          <div class="sol-item"><span class="sc">✓</span><p>Tabela ANVISA gerada com um clique</p></div>
+          <div class="sol-item"><span class="sc">✓</span><p>Cálculos precisos com banco integrado</p></div>
+          <div class="sol-item"><span class="sc">✓</span><p>Verificação automática de limites legais</p></div>
+          <div class="sol-item"><span class="sc">✓</span><p>100% offline — funciona em qualquer lugar</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section id="features">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <span class="tag">funcionalidades</span>
+      <h2>Tudo que você precisa,<br/><span class="grad">em um só lugar</span></h2>
+      <p>Do ingrediente à tabela impressa — NutriCalc cobre todo o fluxo nutricional.</p>
+    </div>
+    <div class="feat-grid">
+      <div class="feat-card" data-aos="fade-up" data-aos-delay="0"><div class="fi green">📋</div><h3>Tabela ANVISA</h3><p>Formato oficial com 100 g, porção e %VD gerado automaticamente.</p></div>
+      <div class="feat-card" data-aos="fade-up" data-aos-delay="70"><div class="fi orange">🔥</div><h3>Dashboard Macros</h3><p>Cards visuais de Calorias, Proteínas, Carboidratos e Gorduras em tempo real.</p></div>
+      <div class="feat-card" data-aos="fade-up" data-aos-delay="140"><div class="fi blue">🧪</div><h3>Análise Conservantes</h3><p>Alerta limites ANVISA/UE e estima validade do produto com base no pH.</p></div>
+      <div class="feat-card" data-aos="fade-up" data-aos-delay="0"><div class="fi purple">📊</div><h3>Gráfico Radar</h3><p>Visualize o equilíbrio nutricional com radar de 6 eixos.</p></div>
+      <div class="feat-card" data-aos="fade-up" data-aos-delay="70"><div class="fi green">⚖️</div><h3>Rendimento & Perda</h3><p>Recalcula nutrientes com fator de concentração após o preparo.</p></div>
+      <div class="feat-card" data-aos="fade-up" data-aos-delay="140"><div class="fi red">🌡️</div><h3>Fator pH</h3><p>Correção automática de eficácia dos conservantes pelo pH da receita.</p></div>
+      <div class="feat-card" data-aos="fade-up" data-aos-delay="0"><div class="fi blue">📂</div><h3>Banco de Receitas</h3><p>SQLite local — salve receitas ilimitadas, seus dados ficam no seu PC.</p></div>
+      <div class="feat-card" data-aos="fade-up" data-aos-delay="70"><div class="fi orange">✏️</div><h3>Alimentos Custom</h3><p>Cadastre e edite qualquer alimento com valores nutricionais por 100 g.</p></div>
+      <div class="feat-card" data-aos="fade-up" data-aos-delay="140"><div class="fi purple">🌗</div><h3>Tema Claro & Escuro</h3><p>Troca em tempo real preservando o estado completo da receita.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- DEMO VIDEO -->
+<section id="demo">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <span class="tag">demonstração</span>
+      <h2>Veja em ação —<br/><span class="grad">menos de 1 minuto</span></h2>
+      <p>NutriCalc calculando uma receita completa, do ingrediente à tabela nutricional.</p>
+    </div>
+    <div class="video-container" data-aos="zoom-in">
+      <div class="video-glow"></div>
+      <div class="video-frame">
+        <div class="mockup-bar">
+          <span class="dot rd"></span><span class="dot yl"></span><span class="dot gn"></span>
+          <span class="mbar-title">demo.mp4 — NutriCalc v1.0</span>
+        </div>
+        <video controls preload="metadata" poster="screen1.png">
+          <source src="demo.mp4" type="video/mp4"/>
+        </video>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <span class="tag">screenshots</span>
+      <h2>Interface limpa,<br/><span class="grad">design profissional</span></h2>
+      <p>Clique para ampliar.</p>
+    </div>
+    <div class="gallery-grid">
+      <div class="gal-item gal-large" data-aos="fade-right" onclick="openLightbox('screen1.png','Tela principal — Tabela Nutricional')">
+        <img src="screen1.png" alt="NutriCalc tela principal" loading="lazy"/>
+        <div class="gal-overlay"><span class="gz">⛶</span><span class="gl">Tela principal</span></div>
+      </div>
+      <div class="gal-col">
+        <div class="gal-item" data-aos="fade-left" data-aos-delay="80" onclick="openLightbox('screen3.png','Modo escuro — Radar Nutricional')">
+          <img src="screen3.png" alt="Modo escuro" loading="lazy"/>
+          <div class="gal-overlay"><span class="gz">⛶</span><span class="gl">Modo escuro</span></div>
+        </div>
+        <div class="gal-item" data-aos="fade-left" data-aos-delay="160" onclick="openLightbox('screen2.png','Rendimento & Perda')">
+          <img src="screen2.png" alt="Rendimento e perda" loading="lazy"/>
+          <div class="gal-overlay"><span class="gz">⛶</span><span class="gl">Rendimento & Perda</span></div>
+        </div>
+        <div class="gal-item" data-aos="fade-left" data-aos-delay="240" onclick="openLightbox('screen4.png','Cadastro de Alimento')">
+          <img src="screen4.png" alt="Cadastro alimento" loading="lazy"/>
+          <div class="gal-overlay"><span class="gz">⛶</span><span class="gl">Cadastro de Alimento</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="lightbox" id="lightbox" onclick="closeLightbox()">
+  <span class="lb-close">✕</span>
+  <div class="lb-content" onclick="event.stopPropagation()">
+    <img id="lb-img" src="" alt=""/>
+    <p id="lb-cap"></p>
+  </div>
+</div>
+
+<!-- EXAMPLE RECIPE -->
+<section id="example">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <span class="tag">exemplo real</span>
+      <h2>Brigadeiro Tradicional<br/><span class="grad">calculado ao vivo</span></h2>
+    </div>
+    <div class="ex-dashboard" data-aos="zoom-in">
+      <div class="ex-left">
+        <div class="ex-ttl">📂 Ingredientes</div>
+        <div class="ex-ings">
+          <div class="ex-ing"><span>Leite condensado</span><b>395 g</b></div>
+          <div class="ex-ing"><span>Chocolate em pó 50%</span><b>20 g</b></div>
+          <div class="ex-ing"><span>Manteiga</span><b>10 g</b></div>
+        </div>
+        <div class="ex-divider"></div>
+        <div class="ex-meta"><span>Porção:</span><b>100 g</b></div>
+        <div class="ex-meta"><span>Peso total:</span><b>425 g</b></div>
+        <div class="ex-meta"><span>Peso final:</span><b>390 g</b></div>
+      </div>
+      <div class="ex-right">
+        <div class="ex-macros">
+          <div class="ex-mc" style="--c:#e07c2a"><div class="em-icon">🔥</div><div class="em-val">1.415</div><div class="em-u">kcal</div><div class="em-l">Calorias</div></div>
+          <div class="ex-mc" style="--c:#3a6fb5"><div class="em-icon">💪</div><div class="em-val">33,4</div><div class="em-u">g</div><div class="em-l">Proteínas</div></div>
+          <div class="ex-mc" style="--c:#c47c2a"><div class="em-icon">⚡</div><div class="em-val">225,9</div><div class="em-u">g</div><div class="em-l">Carboidratos</div></div>
+          <div class="ex-mc" style="--c:#b54a4a"><div class="em-icon">🧈</div><div class="em-val">42,5</div><div class="em-u">g</div><div class="em-l">Gorduras</div></div>
+        </div>
+        <div class="ex-tbl">
+          <div class="ex-tbl-hdr"><span>Nutriente</span><span>100 g</span><span>Porção</span><span>%VD</span></div>
+          <div class="ex-row alt"><span>Valor energético</span><span>1414,5 kcal</span><span>1414,5</span><span class="vd gvd">71%</span></div>
+          <div class="ex-row"><span>Carboidratos</span><span>225,9 g</span><span>225,9</span><span class="vd ovd">75%</span></div>
+          <div class="ex-row alt"><span>&nbsp;&nbsp;Açúcares</span><span>223,3 g</span><span>223,3</span><span class="vd">**</span></div>
+          <div class="ex-row"><span>Proteínas</span><span>33,4 g</span><span>33,4</span><span class="vd bvd">45%</span></div>
+          <div class="ex-row alt"><span>Gorduras totais</span><span>42,5 g</span><span>42,5</span><span class="vd rvd">65%</span></div>
+          <div class="ex-row"><span>Sódio</span><span>568,4 mg</span><span>568,4</span><span class="vd ovd">25%</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section id="how">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <span class="tag">como funciona</span>
+      <h2>Da receita à tabela<br/><span class="grad">em 4 passos</span></h2>
+    </div>
+    <div class="how-grid">
+      <div class="how-card" data-aos="fade-up" data-aos-delay="0"><div class="hn">01</div><div class="hi">📂</div><h3>Crie uma receita</h3><p>Clique em <b>+ Nova Receita</b>, dê um nome e comece — ou reabra qualquer receita salva.</p></div>
+      <div class="how-arr" data-aos="fade-up" data-aos-delay="60">→</div>
+      <div class="how-card" data-aos="fade-up" data-aos-delay="120"><div class="hn">02</div><div class="hi">🥗</div><h3>Adicione ingredientes</h3><p>Selecione do banco de dados, informe quantidade e unidade. Adicione conservantes se precisar.</p></div>
+      <div class="how-arr" data-aos="fade-up" data-aos-delay="180">→</div>
+      <div class="how-card" data-aos="fade-up" data-aos-delay="240"><div class="hn">03</div><div class="hi">⚖️</div><h3>Informe o peso</h3><p>Preencha porções, tamanho da porção, peso total e peso final após preparo.</p></div>
+      <div class="how-arr" data-aos="fade-up" data-aos-delay="300">→</div>
+      <div class="how-card" data-aos="fade-up" data-aos-delay="360"><div class="hn">04</div><div class="hi">📋</div><h3>Veja o resultado</h3><p>Clique em <b>⚡ Calcular</b>. Tabela ANVISA, radar nutricional e análise gerados na hora.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- BENEFITS -->
+<section id="benefits">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <span class="tag">benefícios</span>
+      <h2>Por que o NutriCalc<br/><span class="grad">é diferente</span></h2>
+    </div>
+    <div class="ben-grid">
+      <div class="ben-card" data-aos="fade-up" data-aos-delay="0"><div class="ben-icon">⚡</div><h3>Rápido</h3><p>Tabela gerada em menos de 3 segundos. Sem esperar carregamento de páginas.</p><div class="ben-bar"><div class="ben-fill" style="--w:95%"></div></div><span class="ben-pct">95% mais rápido que planilhas</span></div>
+      <div class="ben-card" data-aos="fade-up" data-aos-delay="100"><div class="ben-icon">🎯</div><h3>Preciso</h3><p>Banco nutricional validado com valores por 100 g. Sem margem para erro humano.</p><div class="ben-bar"><div class="ben-fill" style="--w:99%"></div></div><span class="ben-pct">99% de precisão</span></div>
+      <div class="ben-card" data-aos="fade-up" data-aos-delay="200"><div class="ben-icon">🔒</div><h3>Offline</h3><p>Funciona sem internet. Seus dados ficam no computador — sem nuvem, sem assinatura.</p><div class="ben-bar"><div class="ben-fill" style="--w:100%"></div></div><span class="ben-pct">100% local e seguro</span></div>
+      <div class="ben-card" data-aos="fade-up" data-aos-delay="300"><div class="ben-icon">😊</div><h3>Fácil</h3><p>Interface intuitiva com modo claro e escuro. Não precisa de treinamento para começar.</p><div class="ben-bar"><div class="ben-fill" style="--w:90%"></div></div><span class="ben-pct">Curva de aprendizado mínima</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- AUDIENCE -->
+<section id="audience">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <span class="tag">para quem é</span>
+      <h2>O NutriCalc foi feito<br/><span class="grad">para você</span></h2>
+    </div>
+    <div class="aud-grid">
+      <div class="aud-card" data-aos="fade-up" data-aos-delay="0"><div class="aud-icon">🩺</div><h3>Nutricionistas</h3><p>Gere tabelas em consultas, agilize atendimentos e aumente sua produtividade.</p><ul><li>✓ Tabela ANVISA em segundos</li><li>✓ Múltiplas receitas</li><li>✓ Análise de conservantes</li></ul></div>
+      <div class="aud-card" data-aos="fade-up" data-aos-delay="100"><div class="aud-icon">🏋️</div><h3>Fitness & Atletas</h3><p>Monitore macros, monte dietas e controle calorias com precisão científica.</p><ul><li>✓ Dashboard de macros</li><li>✓ Gráfico radar</li><li>✓ Cálculo de porções</li></ul></div>
+      <div class="aud-card featured-aud" data-aos="fade-up" data-aos-delay="200"><div class="aud-badge">Mais popular</div><div class="aud-icon">🏭</div><h3>Indústria Alimentícia</h3><p>Padarias, confeitarias e pequenos produtores que precisam de rotulagem correta.</p><ul><li>✓ Padrão ANVISA completo</li><li>✓ Limite de conservantes</li><li>✓ Rendimento pós-preparo</li></ul></div>
+      <div class="aud-card" data-aos="fade-up" data-aos-delay="300"><div class="aud-icon">👨‍🍳</div><h3>Uso Pessoal</h3><p>Para quem quer entender o que come e controlar a alimentação da família.</p><ul><li>✓ Fácil de usar</li><li>✓ Interface intuitiva</li><li>✓ Sem mensalidade</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROFESSIONAL -->
+<section id="professional">
+  <div class="container">
+    <div class="pro-grid">
+      <div class="pro-text" data-aos="fade-right">
+        <span class="tag">uso profissional</span>
+        <h2>Ideal para consultas<br/><span class="grad">e produção em escala</span></h2>
+        <div class="pro-items">
+          <div class="pro-item" data-aos="fade-up" data-aos-delay="100"><div class="pro-icon">⏱️</div><div><h4>Agiliza o atendimento</h4><p>Reduza o tempo de análise de horas para segundos durante consultas.</p></div></div>
+          <div class="pro-item" data-aos="fade-up" data-aos-delay="200"><div class="pro-icon">📈</div><div><h4>Aumenta a produtividade</h4><p>Gerencie receitas de múltiplos clientes, todas organizadas no banco local.</p></div></div>
+          <div class="pro-item" data-aos="fade-up" data-aos-delay="300"><div class="pro-icon">🏆</div><div><h4>Transmite credibilidade</h4><p>Entregue tabelas profissionais ANVISA, aumentando a confiança dos clientes.</p></div></div>
+        </div>
+      </div>
+      <div class="pro-img" data-aos="fade-left">
+        <div class="pro-mockup"><img src="screen3.png" alt="NutriCalc profissional"/><div class="pro-glow"></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CALCULATOR DEMO -->
+<section id="calculator">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <span class="tag">calculadora demo</span>
+      <h2>Experimente agora<br/><span class="grad">no navegador</span></h2>
+      <p>Adicione ingredientes e veja os macros calculados em tempo real.</p>
+    </div>
+    <div class="calc-wrap" data-aos="zoom-in">
+      <div class="calc-left">
+        <div class="calc-hdr"><span>🥗 Ingredientes</span><button onclick="addRow()" class="calc-add">＋ Adicionar</button></div>
+        <div id="calc-rows"></div>
+        <button class="btn btn-primary calc-btn" onclick="calcMacros()">⚡ Calcular Macros</button>
+      </div>
+      <div class="calc-right">
+        <div class="calc-rhdr">📊 Resultado por 100 g</div>
+        <div class="calc-mcards">
+          <div class="cm" style="--c:#e07c2a"><div class="cm-val" id="r-kcal">—</div><div class="cm-u">kcal</div><div class="cm-l">Calorias</div></div>
+          <div class="cm" style="--c:#3a6fb5"><div class="cm-val" id="r-prot">—</div><div class="cm-u">g</div><div class="cm-l">Proteínas</div></div>
+          <div class="cm" style="--c:#c47c2a"><div class="cm-val" id="r-carb">—</div><div class="cm-u">g</div><div class="cm-l">Carboidratos</div></div>
+          <div class="cm" style="--c:#b54a4a"><div class="cm-val" id="r-fat">—</div><div class="cm-u">g</div><div class="cm-l">Gorduras</div></div>
+        </div>
+        <p class="calc-note">* Valores aproximados. O NutriCalc completo usa banco de dados validado com 40+ alimentos.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- UPDATES -->
+<section id="updates">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <span class="tag">novidades</span>
+      <h2>Versão <span class="grad">1.0</span> — O que há de novo</h2>
+    </div>
+    <div class="upd-list">
+      <div class="upd-item" data-aos="fade-up" data-aos-delay="0"><div class="upd-badge new">Novo</div><div class="upd-body"><h4>Banco SQLite completo</h4><p>Receitas salvas em banco local — mais rápido, seguro e sem risco de perda.</p></div><span class="upd-v">v1.0</span></div>
+      <div class="upd-item" data-aos="fade-up" data-aos-delay="80"><div class="upd-badge new">Novo</div><div class="upd-body"><h4>Modo escuro / claro em tempo real</h4><p>Alterne temas sem reiniciar. Estado da receita preservado na troca.</p></div><span class="upd-v">v1.0</span></div>
+      <div class="upd-item" data-aos="fade-up" data-aos-delay="160"><div class="upd-badge imp">Melhorado</div><div class="upd-body"><h4>Interface redesenhada</h4><p>Cards de macros, espaçamentos otimizados, botões CTA e hierarquia visual clara.</p></div><span class="upd-v">v1.0</span></div>
+      <div class="upd-item" data-aos="fade-up" data-aos-delay="240"><div class="upd-badge imp">Melhorado</div><div class="upd-body"><h4>Análise de pH para conservantes</h4><p>Fator de correção automático de eficácia com base no pH da receita.</p></div><span class="upd-v">v1.0</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="container">
+    <div class="contact-card" data-aos="zoom-in">
+      <div class="contact-glow"></div>
+      <div class="cbadge">🎁 versão teste disponível</div>
+      <h2>Pronto para economizar<br/><span class="grad">horas de trabalho?</span></h2>
+      <p>Entre em contato pelo WhatsApp para adquirir a versão de teste.</p>
+      <div class="phones">
+        <div class="phone-btn"><span class="ph-ico">📞</span><div><div class="ph-lbl">Ligar ou WhatsApp</div><div class="ph-num">(32) 98838‑1454</div></div><button class="copy-btn" onclick="copyPhone(event,'32988381454')">⎘ Copiar</button></div>
+        <div class="phone-btn"><span class="ph-ico">📞</span><div><div class="ph-lbl">Ligar ou WhatsApp</div><div class="ph-num">(32) 98873‑8293</div></div><button class="copy-btn" onclick="copyPhone(event,'32988738293')">⎘ Copiar</button></div>
+      </div>
+      <div class="contact-btns">
+        <a href="https://wa.me/5532988381454?text=Ol%C3%A1%2C%20tenho%20interesse%20no%20NutriCalc!" target="_blank" class="btn btn-whatsapp btn-lg">💬 WhatsApp (32) 98838‑1454</a>
+        <a href="https://wa.me/5532988738293?text=Ol%C3%A1%2C%20tenho%20interesse%20no%20NutriCalc!" target="_blank" class="btn btn-whatsapp btn-lg">💬 WhatsApp (32) 98873‑8293</a>
+      </div>
+      <p class="cnote">Atendimento rápido via WhatsApp &nbsp;·&nbsp; LogomaniaJF &nbsp;·&nbsp; Juiz de Fora, MG</p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo"><span class="logo-verde">Nutri</span><span class="logo-branco">Calc</span></div>
+        <p>Calculadora nutricional profissional para Windows.</p>
+        <a href="https://wa.me/5532988381454" target="_blank" class="social-btn">💬 WhatsApp</a>
+      </div>
+      <div class="footer-col"><h4>Navegação</h4><a href="#hero">Início</a><a href="#features">Funcionalidades</a><a href="#demo">Demonstração</a><a href="#gallery">Screenshots</a><a href="#how">Como funciona</a></div>
+      <div class="footer-col"><h4>Informações</h4><a href="#audience">Para quem</a><a href="#benefits">Benefícios</a><a href="#calculator">Calculadora demo</a><a href="#updates">Novidades</a><a href="#contact">Contato</a></div>
+      <div class="footer-col"><h4>Contato</h4><a href="tel:+5532988381454">(32) 98838‑1454</a><a href="tel:+5532988738293">(32) 98873‑8293</a><a href="https://wa.me/5532988381454" target="_blank">WhatsApp</a><span>📍 Juiz de Fora, MG</span></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 LogomaniaJF · Todos os direitos reservados</span><span>NutriCalc v1.0</span></div>
+  </div>
+</footer>
+
+<div class="toast" id="toast">Número copiado! ✓</div>
+<script src="script.js"></script>
+</body>
+</html>
